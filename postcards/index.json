@@ -1,0 +1,1337 @@
+{
+ "photos": [
+  {
+   "id": "au-0001",
+   "pano": true,
+   "look": 0.5,
+   "country": "AU",
+   "lat": -27.453644,
+   "lng": 153.037567,
+   "difficulty": 2,
+   "place": "Μπρίσμπαν",
+   "takenAt": "2022-07",
+   "author": "sealjack",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapillary_(6aNjslVr9FvCxgkBQ0TcYI)_(sealjack)_2022-07-13_07H48M20S000.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "31130ddc4e41827225565c8e1f44acbe013d1f8d30a52a59c2c9fc77b24ce76c",
+   "bytes": 569528,
+   "clues": [
+    {
+     "rect": [
+      0.34,
+      0.35,
+      0.017,
+      0.06
+     ],
+     "text": "Η σημαία της Αυστραλίας στο μπαλκόνι."
+    },
+    {
+     "rect": [
+      0.72,
+      0.505,
+      0.07,
+      0.05
+     ],
+     "text": "«Ute»: αυτοκίνητο με καρότσα πίσω, αγαπημένο των Αυστραλών."
+    },
+    {
+     "rect": [
+      0.44,
+      0.49,
+      0.06,
+      0.09
+     ],
+     "text": "Τα αυτοκίνητα πάνε από την αριστερή πλευρά του δρόμου."
+    }
+   ],
+   "contrast": {
+    "NZ": "Η σημαία της Νέας Ζηλανδίας μοιάζει, αλλά έχει τέσσερα κόκκινα αστέρια.",
+    "GB": "Και στη Βρετανία οδηγούν αριστερά, αλλά τέτοια αυτοκίνητα με καρότσα είναι σπάνια."
+   }
+  },
+  {
+   "id": "br-0001",
+   "pano": true,
+   "look": 0.15,
+   "country": "BR",
+   "lat": -22.97237,
+   "lng": -43.20179,
+   "difficulty": 3,
+   "place": "Ρίο ντε Ζανέιρο",
+   "takenAt": "2023-06",
+   "author": "Avelludo",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Incerteza_de_Marmura,_Parque_da_Catacumba_(junho_2023)_(360%C2%B0).jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "30c244e5e66455051e0302b0357c3626a3fbd4fe0246fda9b1f717f5884ce5c3",
+   "bytes": 1631458,
+   "clues": [
+    {
+     "rect": [
+      0.75,
+      0.475,
+      0.03,
+      0.095
+     ],
+     "text": "Πινακίδα στα πορτογαλικά, με ένα τουκάν ζωγραφισμένο."
+    },
+    {
+     "rect": [
+      0.103,
+      0.515,
+      0.019,
+      0.055
+     ],
+     "text": "Πορτοκαλί καλαθάκι, όπως σε όλο το Ρίο."
+    },
+    {
+     "rect": [
+      0.87,
+      0.43,
+      0.065,
+      0.08
+     ],
+     "text": "Απότομος βράχος μέσα στην ομίχλη, πίσω από τη λιμνοθάλασσα: το τοπίο του Ρίο."
+    }
+   ],
+   "contrast": {
+    "PT": "Και στην Πορτογαλία μιλούν πορτογαλικά, αλλά δεν έχει τροπικό δάσος ούτε τουκάν."
+   }
+  },
+  {
+   "id": "cr-0001",
+   "pano": true,
+   "look": 0.5,
+   "country": "CR",
+   "lat": 9.935618,
+   "lng": -84.095455,
+   "difficulty": 3,
+   "place": "Σαν Χοσέ",
+   "takenAt": "2023-07",
+   "author": "kaart5",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapillary_(3732371473749730,_LFe36AqMtoKcpHmaOSV0BN)_(kaart5)_2023-07-18_06H38M01S000.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "1e6c2e766cbce6d7ba9d6564189bec40ec0717b9465164dd10cf6873fe105874",
+   "bytes": 628434,
+   "clues": [
+    {
+     "rect": [
+      0.905,
+      0.425,
+      0.021,
+      0.115
+     ],
+     "text": "Purdy Motor: η αντιπροσωπεία της Toyota στην Κόστα Ρίκα."
+    },
+    {
+     "rect": [
+      0.807,
+      0.45,
+      0.056,
+      0.06
+     ],
+     "text": "Διαφήμιση στα ισπανικά: «Μην το οδηγείς, κακομεταχειρίσου το»."
+    },
+    {
+     "rect": [
+      0.545,
+      0.51,
+      0.115,
+      0.06
+     ],
+     "text": "Κράσπεδο βαμμένο κίτρινο, που σημαίνει ότι απαγορεύεται να παρκάρεις."
+    }
+   ],
+   "contrast": {}
+  },
+  {
+   "id": "cu-0001",
+   "pano": true,
+   "look": 0.62,
+   "country": "CU",
+   "lat": 23.136266,
+   "lng": -82.35979,
+   "difficulty": 2,
+   "place": "Αβάνα",
+   "takenAt": "2016-12",
+   "author": "gyllen",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapillary_16H47M42S000_La_Habana_cu_(_0ELnhDot6i_VZAi5SR1sA,_3867605413358006)_(gyllen)_2016-12-20.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "45a5cc91046fc3a014a1eaeb40b7b75c5908bd8c2b530214d3f3e0da03273033",
+   "bytes": 506338,
+   "clues": [
+    {
+     "rect": [
+      0.51,
+      0.33,
+      0.182,
+      0.22
+     ],
+     "text": "Το Μεγάλο Θέατρο της Αβάνας, γεμάτο αγάλματα και σκαλίσματα."
+    },
+    {
+     "rect": [
+      0.628,
+      0.52,
+      0.064,
+      0.03
+     ],
+     "text": "Παλιά αμερικάνικα αυτοκίνητα σε έντονα χρώματα, που στην Κούβα κυκλοφορούν ακόμα."
+    },
+    {
+     "rect": [
+      0.785,
+      0.33,
+      0.09,
+      0.21
+     ],
+     "text": "Βασιλικοί φοίνικες, το εθνικό δέντρο της Κούβας."
+    }
+   ],
+   "contrast": {}
+  },
+  {
+   "id": "de-0001",
+   "pano": true,
+   "look": 0.5,
+   "country": "DE",
+   "lat": 52.509436,
+   "lng": 13.376967,
+   "difficulty": 2,
+   "place": "Βερολίνο",
+   "takenAt": "2016-04",
+   "author": "Ansgar Koreng",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Potsdamer_Platz,_Berlin,_360x180,_160403,_ako.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "72ec2f3cc1d476d6c09ee6f82333510b30e29b65d428386227cb2691e296d17d",
+   "bytes": 1186058,
+   "clues": [
+    {
+     "rect": [
+      0.017,
+      0.375,
+      0.034,
+      0.075
+     ],
+     "text": "Πράσινο «S» σε λευκό: είσοδος του S-Bahn, του προαστιακού σιδηρόδρομου των γερμανικών πόλεων."
+    },
+    {
+     "rect": [
+      0.86,
+      0.42,
+      0.028,
+      0.085
+     ],
+     "text": "Κίτρινο κουτί με κουμπί στο φανάρι πεζών, πολύ συνηθισμένο στη Γερμανία."
+    },
+    {
+     "rect": [
+      0.37,
+      0.23,
+      0.2,
+      0.27
+     ],
+     "text": "Οι ουρανοξύστες της Πότσνταμερ Πλατς, του κέντρου που ξαναχτίστηκε μετά την πτώση του Τείχους του Βερολίνου."
+    }
+   ],
+   "contrast": {
+    "AT": "Και η Αυστρία έχει S-Bahn με το ίδιο «S», αλλά όχι τέτοιο σύμπλεγμα ουρανοξυστών στο κέντρο της Βιέννης.",
+    "NL": "Στην Ολλανδία τα φανάρια πεζών δεν έχουν αυτό το κίτρινο κουτί, και οι ποδηλατόδρομοι θα ήταν κόκκινοι."
+   }
+  },
+  {
+   "id": "es-0001",
+   "pano": true,
+   "look": 0.5,
+   "country": "ES",
+   "lat": 40.343049,
+   "lng": -3.748767,
+   "difficulty": 1,
+   "place": "Λεγανές, Μαδρίτη",
+   "takenAt": "2022-04",
+   "author": "skfd",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapillary_(6285827444788614,_ycePxHaXgwIMvBLV94sGS2)_(skfd)_2022-04-25_13H00M31S000.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "84cbd51adf0e1bff3260a330aec81fd3f20901326950b101ec2e38e85296dcce",
+   "bytes": 1138314,
+   "clues": [
+    {
+     "rect": [
+      0.13,
+      0.33,
+      0.295,
+      0.14
+     ],
+     "text": "«Alimentación»: έτσι λέγεται στην Ισπανία το μικρό παντοπωλείο. Το Leganés είναι πόλη δίπλα στη Μαδρίτη."
+    },
+    {
+     "rect": [
+      0.45,
+      0.46,
+      0.04,
+      0.15
+     ],
+     "text": "Ταβέρνα με βαρέλια για τραπέζια στο πεζοδρόμιο."
+    },
+    {
+     "rect": [
+      0.64,
+      0.37,
+      0.1,
+      0.13
+     ],
+     "text": "Πολυκατοικία από κόκκινο τούβλο, πολύ συνηθισμένη γύρω από τη Μαδρίτη."
+    }
+   ],
+   "contrast": {
+    "MX": "Στο Μεξικό το μικρό παντοπωλείο γράφει συνήθως «Abarrotes»."
+   }
+  },
+  {
+   "id": "fr-0001",
+   "pano": true,
+   "look": 0.5,
+   "country": "FR",
+   "lat": 48.859799,
+   "lng": 2.344255,
+   "difficulty": 2,
+   "place": "Παρίσι",
+   "takenAt": "2020-08",
+   "author": "geovelo",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapillary_(897227534168984,_ZMmtblQyfzHEEcQyxMDdFL)_(geovelo)_2020-08-18_19H43M11S000.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "24d92c067ab4dfd69c4339043784d37561493a8d38cc27de2a379216d8b7d17b",
+   "bytes": 398604,
+   "clues": [
+    {
+     "rect": [
+      0.515,
+      0.36,
+      0.095,
+      0.14
+     ],
+     "text": "Κτίριο από μπεζ πέτρα, με μακρύ μπαλκόνι και γκρίζα σοφίτα: το στιλ που έφερε στο Παρίσι ο Οσμάν τον 19ο αιώνα."
+    },
+    {
+     "rect": [
+      0.688,
+      0.34,
+      0.032,
+      0.26
+     ],
+     "text": "Σκαλιστός φανοστάτης από μαντέμι, όπως σε πολλούς δρόμους του Παρισιού."
+    },
+    {
+     "rect": [
+      0.63,
+      0.56,
+      0.042,
+      0.05
+     ],
+     "text": "Χαμηλό κάγκελο με σταυρό σε σχήμα Χ, που χωρίζει τα πεζοδρόμια του Παρισιού από τον δρόμο."
+    }
+   ],
+   "contrast": {}
+  },
+  {
+   "id": "gb-0001",
+   "country": "GB",
+   "lat": 53.95647,
+   "lng": -1.0817,
+   "difficulty": 1,
+   "place": "Γιορκ",
+   "takenAt": "2026-04",
+   "author": "Malcolmxl5",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Post_box_and_telephone_kiosks_Clifford_Street_York_Apr26.jpg",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "changes": "Περικοπή σε 3:2, σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "1fad76893a7d0b64a248bebe4702227c63fb24af6fc94eac4951740615736b5e",
+   "bytes": 214150,
+   "clues": [
+    {
+     "rect": [
+      0.064,
+      0.329,
+      0.227,
+      0.5501
+     ],
+     "text": "Κόκκινο κυλινδρικό γραμματοκιβώτιο με το μονόγραμμα της βασίλισσας Ελισάβετ (EIIR)."
+    },
+    {
+     "rect": [
+      0.4,
+      0.0163,
+      0.5,
+      0.9
+     ],
+     "text": "Δημόσιοι τηλεφωνικοί θάλαμοι και διαφήμιση στα αγγλικά."
+    },
+    {
+     "rect": [
+      0,
+      0,
+      0.4,
+      0.3088
+     ],
+     "text": "Κόκκινα τούβλα και σιδερένια κάγκελα, όπως σε πολλές βρετανικές πόλεις."
+    }
+   ],
+   "contrast": {
+    "IE": "Στην Ιρλανδία τα γραμματοκιβώτια είναι πράσινα.",
+    "MT": "Και η Μάλτα έχει κόκκινα γραμματοκιβώτια, αλλά όχι τέτοια τούβλινα κτίρια."
+   }
+  },
+  {
+   "id": "gr-0001",
+   "pano": true,
+   "look": 0.35,
+   "country": "GR",
+   "lat": 37.987364,
+   "lng": 23.75721,
+   "difficulty": 2,
+   "place": "Αθήνα",
+   "takenAt": "2022-07",
+   "author": "zaf3kala",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapillary_(YwEl10JirdCk56up9FyaTH)_(zaf3kala)_2022-07-22_16H52M28S000.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "31d0cc3ba6ac0a2fcd66987e872d63b3b21e672328ff6a24cdf10719a7213e40",
+   "bytes": 528862,
+   "clues": [
+    {
+     "rect": [
+      0.846,
+      0.43,
+      0.03,
+      0.135
+     ],
+     "text": "Πινακίδα του μετρό της Αθήνας, με το όνομα του σταθμού στα ελληνικά."
+    },
+    {
+     "rect": [
+      0.432,
+      0.525,
+      0.04,
+      0.05
+     ],
+     "text": "Κίτρινο ταξί: στην Αθήνα όλα τα ταξί είναι κίτρινα."
+    },
+    {
+     "rect": [
+      0.32,
+      0.42,
+      0.055,
+      0.085
+     ],
+     "text": "Πολυκατοικία με σειρές από μπαλκόνια και τέντες, η πιο συνηθισμένη εικόνα της Αθήνας."
+    }
+   ],
+   "contrast": {
+    "CY": "Και η Κύπρος έχει ελληνικές πινακίδες, αλλά δεν έχει μετρό."
+   }
+  },
+  {
+   "id": "id-0001",
+   "pano": true,
+   "look": 0.5,
+   "country": "ID",
+   "lat": -6.168036,
+   "lng": 106.831182,
+   "difficulty": 3,
+   "place": "Τζακάρτα",
+   "takenAt": "2025-11",
+   "author": "Kaart---360",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapillary_(1853394638883969,_xZdEDnQscgKIoNhLk981AW)_(Kaart---360)_2025-11-09_08H17M09S000.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "e060a741f522eb439772ccce5b906969fc3aa0ad0f4ee77ebdbd5a9f2d5fdc37",
+   "bytes": 843500,
+   "clues": [
+    {
+     "rect": [
+      0.03,
+      0.515,
+      0.09,
+      0.105
+     ],
+     "text": "Γαλάζιο ταξί της Bluebird, της πιο γνωστής εταιρείας ταξί στην Ινδονησία."
+    },
+    {
+     "rect": [
+      0.165,
+      0.52,
+      0.03,
+      0.02
+     ],
+     "text": "«Pariwisata», δηλαδή τουρισμός στα ινδονησιακά. Το γράφουν τα τουριστικά λεωφορεία."
+    },
+    {
+     "rect": [
+      0.94,
+      0.5,
+      0.032,
+      0.06
+     ],
+     "text": "Μπατζάι, το τρίκυκλο ταξί της Τζακάρτα."
+    }
+   ],
+   "contrast": {
+    "MY": "Στα μαλαισιανά ο τουρισμός λέγεται «pelancongan», όχι «pariwisata»."
+   }
+  },
+  {
+   "id": "is-0001",
+   "pano": true,
+   "look": 0.5,
+   "country": "IS",
+   "lat": 64.147187,
+   "lng": -21.90743,
+   "difficulty": 3,
+   "place": "Ρέικιαβικ",
+   "takenAt": "2017-09",
+   "author": "quicksand",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapillary_(1074220386316953,_86uR1HgwLbT5rQaPwD8RVA)_(quicksand)_2017-09-13_14H55M55S760.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "1124c1043f7553f6cbb89cc7a0c8a2e2cc3cc413db56cd736ce0653d9dc266af",
+   "bytes": 522396,
+   "clues": [
+    {
+     "rect": [
+      0.145,
+      0.445,
+      0.045,
+      0.06
+     ],
+     "text": "Το λευκό σπίτι Χόφντι, όπου συναντήθηκαν ο Ρίγκαν και ο Γκορμπατσόφ το 1986."
+    },
+    {
+     "rect": [
+      0.72,
+      0.47,
+      0.23,
+      0.04
+     ],
+     "text": "Το βουνό Έσια, απέναντι από το Ρέικιαβικ, στην άλλη άκρη του κόλπου."
+    },
+    {
+     "rect": [
+      0.05,
+      0.52,
+      0.4,
+      0.09
+     ],
+     "text": "Χαμηλό χορτάρι και καθόλου δέντρα, γιατί φυσάει και κάνει κρύο."
+    }
+   ],
+   "contrast": {
+    "NO": "Στη Νορβηγία τα βουνά πλάι στη θάλασσα έχουν συνήθως δάση."
+   }
+  },
+  {
+   "id": "it-0001",
+   "pano": true,
+   "look": 0.33,
+   "country": "IT",
+   "lat": 45.4305,
+   "lng": 12.357,
+   "difficulty": 1,
+   "place": "Βενετία",
+   "takenAt": "2018-03",
+   "author": "Greg Zaal (Panorama), Rico Cilliers (Backplates)",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_giuseppe_bridge_%E2%80%93_Panorama_(Greg_Zaal_and_Rico_Cilliers_via_Poly_Haven).jpg",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "93189714920a65fd60d88592ccd656ded72ba7938bce6765a68be413b5bb6e39",
+   "bytes": 840590,
+   "clues": [
+    {
+     "rect": [
+      0.27,
+      0.49,
+      0.1,
+      0.13
+     ],
+     "text": "Κανάλι με βάρκες στη θέση του δρόμου: η Βενετία δεν έχει αυτοκίνητα στο κέντρο της."
+    },
+    {
+     "rect": [
+      0.965,
+      0.485,
+      0.03,
+      0.04
+     ],
+     "text": "Ασπρόμαυρη επιγραφή στον τοίχο που γράφει «ponte», δηλαδή γέφυρα στα ιταλικά."
+    },
+    {
+     "rect": [
+      0.645,
+      0.35,
+      0.145,
+      0.2
+     ],
+     "text": "Παλιά σπίτια με τοξωτά παράθυρα και πράσινα παντζούρια."
+    }
+   ],
+   "contrast": {
+    "NL": "Και το Άμστερνταμ έχει κανάλια, αλλά τα σπίτια του είναι στενά, με αετώματα, και χωρίς παντζούρια."
+   }
+  },
+  {
+   "id": "jp-0001",
+   "pano": true,
+   "look": 0.82,
+   "country": "JP",
+   "lat": 35.000972,
+   "lng": 135.819222,
+   "difficulty": 1,
+   "place": "Κιότο",
+   "takenAt": "2024-11",
+   "author": "AsPJT",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yamashina_Bishamondo_Autumn_Leaves_360-degree.jpg",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP, θόλωμα προσώπων",
+   "sha256": "cafc6e6f7d93952aec4dd5d59fee6f2126c182d2de0107fb353a41020a38f3c0",
+   "bytes": 1571822,
+   "clues": [
+    {
+     "rect": [
+      0.805,
+      0.445,
+      0.065,
+      0.15
+     ],
+     "text": "Τεράστιο κόκκινο φανάρι από χαρτί, κρεμασμένο στην πύλη ναού."
+    },
+    {
+     "rect": [
+      0.94,
+      0.4,
+      0.058,
+      0.22
+     ],
+     "text": "Νίο, ο άγριος φύλακας που στέκεται στις πύλες των βουδιστικών ναών της Ιαπωνίας."
+    },
+    {
+     "rect": [
+      0.6,
+      0.515,
+      0.03,
+      0.105
+     ],
+     "text": "Κόκκινο λάβαρο με ιαπωνική γραφή, δώρο πιστού στον ναό."
+    }
+   ],
+   "contrast": {
+    "CN": "Στην Κίνα οι ναοί έχουν συνήθως πιο έντονα καμπυλωτές στέγες και πολύχρωμα σχέδια κάτω από το γείσο."
+   }
+  },
+  {
+   "id": "kr-0001",
+   "pano": true,
+   "look": 0.5,
+   "country": "KR",
+   "lat": 37.567848,
+   "lng": 126.998173,
+   "difficulty": 2,
+   "place": "Σεούλ",
+   "takenAt": "2025-06",
+   "author": "lisbethw1130",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapillary_(10002198969900801,_OgxLe4TrJdMX3AR9qc68Ez)_(lisbethw1130)_2025-06-15_04H53M43S000.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "3e43ddcf39241407c8895d77413fe5855268870ec99f9237db7e470b4c1002a8",
+   "bytes": 793970,
+   "clues": [
+    {
+     "rect": [
+      0.773,
+      0.39,
+      0.027,
+      0.145
+     ],
+     "text": "Στήλη του μετρό της Σεούλ, με τον αριθμό της εξόδου και το όνομα στα κορεατικά."
+    },
+    {
+     "rect": [
+      0.05,
+      0.365,
+      0.063,
+      0.08
+     ],
+     "text": "Κορεατική γραφή: κύκλοι και ίσιες γραμμές, σε μικρά τετράγωνα."
+    },
+    {
+     "rect": [
+      0.942,
+      0.435,
+      0.026,
+      0.035
+     ],
+     "text": "CU, μια από τις μεγαλύτερες αλυσίδες μικρών σούπερ μάρκετ στη Νότια Κορέα."
+    }
+   ],
+   "contrast": {
+    "JP": "Τα ιαπωνικά έχουν πιο καμπύλα γράμματα μαζί με κινεζικά, χωρίς τους κύκλους των κορεατικών."
+   }
+  },
+  {
+   "id": "mg-0001",
+   "pano": true,
+   "look": 0.5,
+   "country": "MG",
+   "lat": -18.873372,
+   "lng": 47.525892,
+   "difficulty": 2,
+   "place": "Ανταναναρίβο",
+   "takenAt": "2026-09",
+   "author": "RindraRz",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapillary_(991480687299593,_ewG6TXmNStWoQK9rlbRnfA)_(RindraRz)_2026-09-08_08H59M05S000.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "98daec6547eb01c1541035c61b86adf35b47beace29be8e98cc436c3b5aac458",
+   "bytes": 755996,
+   "clues": [
+    {
+     "rect": [
+      0.7,
+      0.498,
+      0.062,
+      0.024
+     ],
+     "text": "Διεύθυνση που γράφει «madagascar», και πιο πάνω ένα mail που τελειώνει σε .mg."
+    },
+    {
+     "rect": [
+      0.826,
+      0.355,
+      0.054,
+      0.05
+     ],
+     "text": "Ποσό σε «Ar»: το αριάρι είναι το νόμισμα της Μαδαγασκάρης."
+    },
+    {
+     "rect": [
+      0.138,
+      0.51,
+      0.022,
+      0.05
+     ],
+     "text": "«Eo anilanao», δηλαδή «δίπλα σου» στα μαλαγάσι."
+    }
+   ],
+   "contrast": {}
+  },
+  {
+   "id": "nl-0001",
+   "country": "NL",
+   "lat": 52.1067,
+   "lng": 5.0903,
+   "difficulty": 1,
+   "place": "Ουτρέχτη",
+   "takenAt": "2023-01",
+   "author": "Ulli Ticker",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bike_street_in_Utrecht_Zuilen.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Περικοπή σε 3:2, σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "72f687380a7cce495cf90512f29dc62e7c2586d8562729e96f6b451f8dc08533",
+   "bytes": 226736,
+   "clues": [
+    {
+     "rect": [
+      0.7165,
+      0.008,
+      0.0752,
+      0.167
+     ],
+     "text": "Πινακίδα στα ολλανδικά: «fietsstraat, auto te gast», δηλαδή «ποδηλατόδρομος, τα αυτοκίνητα είναι φιλοξενούμενα»."
+    },
+    {
+     "rect": [
+      0.2795,
+      0.68,
+      0.501,
+      0.32
+     ],
+     "text": "Κόκκινη άσφαλτος: έτσι βάφονται οι ποδηλατόδρομοι στην Ολλανδία."
+    },
+    {
+     "rect": [
+      0.0791,
+      0.65,
+      0.3407,
+      0.19
+     ],
+     "text": "Πολλά παρκαρισμένα ποδήλατα μπροστά σε τούβλινα σπίτια με κεραμίδια."
+    }
+   ],
+   "contrast": {
+    "BE": "Στο Βέλγιο μιλούν επίσης ολλανδικά, αλλά οι κόκκινοι ποδηλατόδρομοι με πινακίδα «fietsstraat» είναι πολύ πιο συνηθισμένοι στην Ολλανδία.",
+    "DE": "Στη Γερμανία η πινακίδα θα ήταν στα γερμανικά: «Fahrradstraße»."
+   }
+  },
+  {
+   "id": "no-0001",
+   "country": "NO",
+   "lat": 60.3732,
+   "lng": 5.34518,
+   "difficulty": 2,
+   "place": "Μπέργκεν",
+   "takenAt": "2024-04",
+   "author": "Tobias121",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sivles_gate.jpg",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "changes": "Περικοπή σε 3:2, σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "f315e96cdac7c36cfdaaf8c210ffd27c1569e519d197b883060fd17954d160a5",
+   "bytes": 463648,
+   "clues": [
+    {
+     "rect": [
+      0,
+      0,
+      0.28,
+      0.725
+     ],
+     "text": "Πολύχρωμες πολυκατοικίες σε πράσινο, γαλάζιο και κίτρινο, χαρακτηριστικές της δυτικής Νορβηγίας."
+    },
+    {
+     "rect": [
+      0.42,
+      0.0275,
+      0.42,
+      0.1913
+     ],
+     "text": "Δασωμένο βουνό ακριβώς πάνω από την πόλη: οι νορβηγικές πόλεις χτίζονται ανάμεσα σε βουνά και φιόρδ."
+    },
+    {
+     "rect": [
+      0.1,
+      0.7025,
+      0.8,
+      0.2975
+     ],
+     "text": "Απότομος δρόμος με σκαλιά και κάγκελα, πάνω σε πλαγιά."
+    }
+   ],
+   "contrast": {
+    "SE": "Στη Σουηδία οι πόλεις σπάνια είναι τόσο απότομες· εδώ τα βουνά πάνω από τα σπίτια δείχνουν τη δυτική Νορβηγία.",
+    "FI": "Η Φινλανδία είναι κυρίως επίπεδη, με λίμνες και όχι τέτοια βουνά πάνω από τις πόλεις."
+   }
+  },
+  {
+   "id": "np-0001",
+   "pano": true,
+   "look": 0.7,
+   "country": "NP",
+   "lat": 27.674534,
+   "lng": 85.325462,
+   "difficulty": 2,
+   "place": "Πατάν",
+   "takenAt": "2021-02",
+   "author": "sarthak",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapillary_(3598157880409389,_1j6oaqkBKQBSXJ6xguGNiS)_(sarthak)_2021-02-27_04H07M00S000.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "4c3ae8eb48b8b65fcde427f2db4b3606b11bd5ef8e68f983ef5e892e614d70d3",
+   "bytes": 454662,
+   "clues": [
+    {
+     "rect": [
+      0.124,
+      0.335,
+      0.024,
+      0.065
+     ],
+     "text": "Πινακίδα που γράφει «Nepal». Οι θάνγκα είναι βουδιστικές ζωγραφιές σε ύφασμα."
+    },
+    {
+     "rect": [
+      0.28,
+      0.39,
+      0.115,
+      0.21
+     ],
+     "text": "Σκαλιστές ξύλινες κολόνες, η τέχνη των Νεβάρ στην κοιλάδα του Κατμαντού."
+    },
+    {
+     "rect": [
+      0.822,
+      0.52,
+      0.06,
+      0.03
+     ],
+     "text": "Γραφή ντεβαναγκάρι: τα γράμματα κρέμονται από μια οριζόντια γραμμή."
+    }
+   ],
+   "contrast": {
+    "IN": "Και η Ινδία έχει την ίδια γραφή, αλλά όχι αυτά τα σπίτια από τούβλο με σκαλιστό ξύλο."
+   }
+  },
+  {
+   "id": "pe-0001",
+   "pano": true,
+   "look": 0.5,
+   "country": "PE",
+   "lat": -12.064187,
+   "lng": -77.037042,
+   "difficulty": 2,
+   "place": "Λίμα",
+   "takenAt": "2024-10",
+   "author": "kaart_360",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapillary_(aU5jdLJE7WnFS6TVK4CNfr)_(kaart_360)_2024-10-01_19H05M25S000.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "cde23dee4246d6632df322830c57e677ac65293c8e8aa66bc0440d8b8f27a270",
+   "bytes": 329690,
+   "clues": [
+    {
+     "rect": [
+      0.755,
+      0.455,
+      0.08,
+      0.05
+     ],
+     "text": "Civa, μια από τις μεγάλες εταιρείες λεωφορείων του Περού."
+    },
+    {
+     "rect": [
+      0.045,
+      0.46,
+      0.062,
+      0.08
+     ],
+     "text": "Λεωφορείο για Άτε και Ουαϊκάν, συνοικίες στα ανατολικά της Λίμα."
+    },
+    {
+     "rect": [
+      0.32,
+      0.34,
+      0.18,
+      0.1
+     ],
+     "text": "Βαρύς γκρίζος ουρανός: η Λίμα έχει μήνες με ομίχλη, αλλά σχεδόν ποτέ βροχή."
+    }
+   ],
+   "contrast": {}
+  },
+  {
+   "id": "ph-0001",
+   "pano": true,
+   "look": 0.42,
+   "country": "PH",
+   "lat": 14.603819,
+   "lng": 120.982734,
+   "difficulty": 2,
+   "place": "Μανίλα",
+   "takenAt": "2024-05",
+   "author": "kaartcam",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapillary_(994970235266784,_FinWsDYmRS1GK9cBU4azpJ)_(kaartcam)_2024-05-05_09H33M42S000.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "043ab1436e9e9c8755962bb076ea885dee1528b1e3c4759b5b9b2521f7ea3769",
+   "bytes": 584434,
+   "clues": [
+    {
+     "rect": [
+      0,
+      0.48,
+      0.05,
+      0.125
+     ],
+     "text": "Τζίπνι: στολισμένο λεωφορείο που ξεκίνησε από τα στρατιωτικά τζιπ των Αμερικανών."
+    },
+    {
+     "rect": [
+      0.055,
+      0.49,
+      0.027,
+      0.05
+     ],
+     "text": "Τρίκυκλο ταξί: μηχανάκι με καλάθι στο πλάι."
+    },
+    {
+     "rect": [
+      0.445,
+      0.45,
+      0.027,
+      0.04
+     ],
+     "text": "Πινακίδα για το Μπινόντο, την παλιά κινεζική συνοικία της Μανίλας."
+    }
+   ],
+   "contrast": {}
+  },
+  {
+   "id": "si-0001",
+   "country": "SI",
+   "lat": 46.0505,
+   "lng": 14.507,
+   "difficulty": 3,
+   "place": "Λιουμπλιάνα",
+   "takenAt": "2011-02",
+   "author": "Maxim Bonte from Kathmandu, Nepal",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ma%C4%8Dek_Street,_Ljubljana.jpg",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "changes": "Περικοπή σε 3:2, σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "564f66f1d13cbe06000db5604d5f571b781abfe4dc218912f5111b6450c06c8c",
+   "bytes": 197144,
+   "clues": [
+    {
+     "rect": [
+      0.43,
+      0.1,
+      0.05,
+      0.28
+     ],
+     "text": "Μπαρόκ καμπαναριό με πράσινο χάλκινο τρούλο, όπως σε πολλές πόλεις της Κεντρικής Ευρώπης."
+    },
+    {
+     "rect": [
+      0.535,
+      0.56,
+      0.055,
+      0.03
+     ],
+     "text": "Πινακίδα στα σλοβενικά."
+    },
+    {
+     "rect": [
+      0.33,
+      0.73,
+      0.2,
+      0.27
+     ],
+     "text": "Πλακόστρωτος πεζόδρομος με ποδήλατα στο κέντρο μιας μικρής πρωτεύουσας."
+    }
+   ],
+   "contrast": {
+    "AT": "Στην Αυστρία οι πινακίδες θα ήταν στα γερμανικά.",
+    "HR": "Τα σλοβενικά μοιάζουν με τα κροατικά, αλλά αυτό το μπαρόκ κέντρο είναι της Λιουμπλιάνας."
+   }
+  },
+  {
+   "id": "sn-0001",
+   "pano": true,
+   "look": 0.35,
+   "country": "SN",
+   "lat": 14.710174,
+   "lng": -17.488548,
+   "difficulty": 3,
+   "place": "Ντακάρ",
+   "takenAt": "2025-12",
+   "author": "Tbo47",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plage_de_Ouakam_%C3%A0_Dakar.jpg",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "b9942792840f41a1f17eb34865db6be61f7286e156c787ee462c231bec005591",
+   "bytes": 882160,
+   "clues": [
+    {
+     "rect": [
+      0.07,
+      0.53,
+      0.24,
+      0.09
+     ],
+     "text": "Μαύρες ηφαιστειακές πέτρες: το Ντακάρ είναι χτισμένο σε παλιά ηφαίστεια, στη δυτική άκρη της Αφρικής."
+    },
+    {
+     "rect": [
+      0.28,
+      0.49,
+      0.06,
+      0.022
+     ],
+     "text": "Μακρόστενες βάρκες ψαράδων στον ορίζοντα."
+    },
+    {
+     "rect": [
+      0.58,
+      0.5,
+      0.22,
+      0.1
+     ],
+     "text": "Κοκκινωπό, ξερό χώμα, όπως σε μεγάλο μέρος της δυτικής Αφρικής."
+    }
+   ],
+   "contrast": {}
+  },
+  {
+   "id": "th-0001",
+   "pano": true,
+   "look": 0.75,
+   "country": "TH",
+   "lat": 13.751527,
+   "lng": 100.498657,
+   "difficulty": 1,
+   "place": "Μπανγκόκ",
+   "takenAt": "2024-12",
+   "author": "mapconcierge",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapillary_(JIgtm4r7flTEpoxc28sjDG)_(mapconcierge)_2024-12-18_01H58M33S537.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "58cd583ac25e0b766885074cf206faef5e61b6dd126356ba58098cf0543197e8",
+   "bytes": 410294,
+   "clues": [
+    {
+     "rect": [
+      0.062,
+      0.5,
+      0.106,
+      0.07
+     ],
+     "text": "«TAXI-METER»: η ταμπέλα στην οροφή των ταξί της Μπανγκόκ."
+    },
+    {
+     "rect": [
+      0.25,
+      0.495,
+      0.042,
+      0.045
+     ],
+     "text": "Ταξί σε έντονα χρώματα, πράσινο και ροζ. Στην Μπανγκόκ κάθε χρώμα δείχνει άλλη εταιρεία."
+    },
+    {
+     "rect": [
+      0.375,
+      0.345,
+      0.175,
+      0.08
+     ],
+     "text": "Ταϊλανδέζικη γραφή, με μικρούς κύκλους στην άκρη των γραμμάτων."
+    }
+   ],
+   "contrast": {
+    "KH": "Η γραφή της Καμπότζης μοιάζει, αλλά είναι πιο γωνιώδης και έχει μικρές «κορυφές» πάνω από τα γράμματα.",
+    "LA": "Τα γράμματα του Λάος μοιάζουν, αλλά είναι πιο στρογγυλά."
+   }
+  },
+  {
+   "id": "tr-0001",
+   "pano": true,
+   "look": 0.5,
+   "country": "TR",
+   "lat": 41.044148,
+   "lng": 28.984846,
+   "difficulty": 2,
+   "place": "Κωνσταντινούπολη",
+   "takenAt": "2021-12",
+   "author": "ademturkmen",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapillary_(0ZGi8UCLY6TblqMo3s91yz)_(ademturkmen)_2021-12-11_11H40M58S000.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "700cfb4c7dad40b2740634ee7b2cc1869a0f4cd38fd9308082823b071d4cf37a",
+   "bytes": 918272,
+   "clues": [
+    {
+     "rect": [
+      0.565,
+      0.55,
+      0.075,
+      0.075
+     ],
+     "text": "Πινακίδα στα τουρκικά: το κεφαλαίο İ με τελεία υπάρχει σε πολύ λίγες γλώσσες."
+    },
+    {
+     "rect": [
+      0.042,
+      0.44,
+      0.03,
+      0.075
+     ],
+     "text": "Φορτηγό με τουρκικά γράμματα όπως το Ç και το ğ."
+    },
+    {
+     "rect": [
+      0.128,
+      0.375,
+      0.038,
+      0.05
+     ],
+     "text": "Κλιματιστικό Vestel, μιας τουρκικής εταιρείας."
+    }
+   ],
+   "contrast": {
+    "AZ": "Και το Αζερμπαϊτζάν γράφει με İ και ğ, αλλά έχει και το γράμμα ə, που εδώ δεν υπάρχει."
+   }
+  },
+  {
+   "id": "us-0001",
+   "pano": true,
+   "look": 0.5,
+   "country": "US",
+   "lat": 40.759269,
+   "lng": -73.985167,
+   "difficulty": 1,
+   "place": "Νέα Υόρκη",
+   "takenAt": "2022-06",
+   "author": "CartographDots",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapillary_(50GnIhPjvNzgDSRtlBMafH)_(CartographDots)_2022-06-28_12H30M14S000.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "513703396368c519f36dafea87871acd77cd50ebf483e9d5cbdcd28f8a9ed667",
+   "bytes": 1043678,
+   "clues": [
+    {
+     "rect": [
+      0.68,
+      0.5,
+      0.048,
+      0.055
+     ],
+     "text": "Περιπολικό της NYPD, της αστυνομίας της Νέας Υόρκης."
+    },
+    {
+     "rect": [
+      0.275,
+      0.432,
+      0.029,
+      0.033
+     ],
+     "text": "«1568 Broadway»: η Μπρόντγουεϊ, ο δρόμος με τα θέατρα."
+    },
+    {
+     "rect": [
+      0.8,
+      0.33,
+      0.17,
+      0.16
+     ],
+     "text": "Γιγάντιες φωτεινές οθόνες: είμαστε στην Τάιμς Σκουέρ."
+    }
+   ],
+   "contrast": {}
+  },
+  {
+   "id": "za-0001",
+   "pano": true,
+   "look": 0.75,
+   "country": "ZA",
+   "lat": -33.922004,
+   "lng": 18.419043,
+   "difficulty": 2,
+   "place": "Κέιπ Τάουν",
+   "takenAt": "2025-10",
+   "author": "missionforinnercity",
+   "authorUrl": null,
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapillary_(834122455647757,_Clz3UnXZ8o40FqYTkNA1SK)_(missionforinnercity)_2025-10-23_07H54M35S500.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "changes": "Σμίκρυνση, μετατροπή σε WebP",
+   "sha256": "a58f12475f624bd8da0c7eeb6f754e37cfb488217a8fa1f2054c874eb65b5c15",
+   "bytes": 935210,
+   "clues": [
+    {
+     "rect": [
+      0.675,
+      0.44,
+      0.031,
+      0.04
+     ],
+     "text": "«The Cape Gallery»: το Cape είναι το ακρωτήριο που έδωσε το όνομά του στην πόλη."
+    },
+    {
+     "rect": [
+      0.79,
+      0.41,
+      0.12,
+      0.145
+     ],
+     "text": "Σπίτι με μικρά τετράγωνα τζάμια και έντονα παντζούρια, από την εποχή των Ολλανδών στο Ακρωτήριο."
+    },
+    {
+     "rect": [
+      0.86,
+      0.46,
+      0.13,
+      0.12
+     ],
+     "text": "Ομπρέλα με την προειδοποίηση για κάτω των 18, στα αγγλικά."
+    }
+   ],
+   "contrast": {}
+  }
+ ]
+}
